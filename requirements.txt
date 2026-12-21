@@ -1,6 +1,6 @@
-anthropic>=2.3.0
+anthropic>=2.3.0,<3
 feedparser>=6.0
 beautifulsoup4>=4.12
 requests>=2.31
 pyyaml>=6.0
-google-genai>=1.30
+google-genai>=3.9,<4  # 3.x 預設 API 改版過，大版本更新前先鎖住

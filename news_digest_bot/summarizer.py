@@ -119,7 +119,14 @@ def _call_gemini(prompt: str, *, model: str, effort: str, max_tokens: int, clien
     from google import genai
     from google.genai import types
 
-    client = client or genai.Client()  # 從 GEMINI_API_KEY 環境變數讀取金鑰
+    # 從 GEMINI_API_KEY 環境變數讀取金鑰。
+    # google-genai 3.x 預設改走 v1，v1 不支援 API 金鑰與 gemini-flash-latest，所以固定用 v1beta；
+    # 503（模型忙線）等暫時性錯誤自動重試，間隔 10、20、40… 秒。
+    client = client or genai.Client(http_options=types.HttpOptions(
+        api_version="v1beta",
+        retry_options=types.HttpRetryOptions(attempts=5, initial_delay=10, max_delay=60,
+                                             http_status_codes=[429, 500, 502, 503, 504]),
+    ))
     response = client.models.generate_content(
         model=model,
         contents=prompt,
