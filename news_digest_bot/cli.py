@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import argparse
 import logging
+import os
+import re
 from pathlib import Path
 
 from .config import load_config
@@ -67,4 +69,27 @@ def main(argv: list[str] | None = None) -> None:
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s")
-    raise SystemExit(run(args.config, args.dry_run, args.db, args.output, args.site))
+    try:
+        code = run(args.config, args.dry_run, args.db, args.output, args.site)
+    except Exception as exc:
+        log.exception("執行失敗")
+        _write_step_summary(f"{type(exc).__name__}: {exc}")
+        raise SystemExit(1) from exc
+    raise SystemExit(code)
+
+
+# 錯誤訊息可能夾帶 webhook 網址或金鑰，寫到公開頁面前先遮掉
+_SECRET_ENVS = ("GEMINI_API_KEY", "ANTHROPIC_API_KEY", "DISCORD_WEBHOOK_URL", "LINE_CHANNEL_ACCESS_TOKEN", "LINE_TO")
+
+
+def _write_step_summary(message: str) -> None:
+    """在 GitHub Actions 的執行總覽頁顯示錯誤原因，不用翻 log 也看得到。"""
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    for name in _SECRET_ENVS:
+        if secret := os.environ.get(name):
+            message = message.replace(secret, "***")
+    message = re.sub(r"https://discord(app)?\.com/api/webhooks/\S+", "https://discord.com/api/webhooks/***", message)
+    with open(path, "a", encoding="utf-8") as f:
+        f.write(f"## ❌ 摘要產生失敗\n\n```\n{message[:3000]}\n```\n")
