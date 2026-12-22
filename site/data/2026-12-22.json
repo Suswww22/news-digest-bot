@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-22",
+  "overview": "今日焦點集中於前沿 AI 模型的迅猛發展及其引發的資安衝擊與地緣政治角力。美國國會通過嚴格的晶片出口管制法案，OpenAI 與 Anthropic 等大廠接連推出強大模型與防護規範，同時微軟高層也對 AI 助長網路攻擊的連鎖代價提出嚴正警告。",
+  "items": [
+    {
+      "article_id": 11,
+      "title": "美國國會通過嚴格 AI 晶片出口管制法案　北京揚言反制",
+      "summary": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得先進 AI 晶片及半導體製造設備，並要求盟友配合收緊政策。北京當局隨即表示將採取堅決措施反制。此舉預期將使美中科技角力與地緣政治緊張關係進一步升級。",
+      "category": "國際",
+      "importance": 5,
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文"
+    },
+    {
+      "article_id": 0,
+      "title": "OpenAI 推出「航行者」計畫　開放企業搶先使用頂尖模型 GPT-Ada",
+      "summary": "OpenAI 發表「航行者」計畫，讓超微（AMD）、Epic Games 等特定企業搶先體驗未公開的內部先進模型 GPT-Ada。該模型具備晶片設計、機器人控制及編寫高效能程式的能力，測試顯示能大幅提升運算產出並降低硬體成本。這項合作象徵頂尖 AI 技術正跨出一般對話助理，深度切入核心工程領域。",
+      "category": "科技",
+      "importance": 5,
+      "url": "https://www.cna.com.tw/news/ait/202612220025.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 2,
+      "title": "微軟執行長納德拉示警 AI 助長網攻　籲降低防禦成本",
+      "summary": "微軟執行長納德拉公開警告，自主 AI 技術大幅降低了網路攻擊門檻，甚至使一般攻擊者具備等同國家級駭客的破壞力。他批評 AI 每次能力升級都迫使企業拉高資安支出，形同對全球經濟課徵永久額外成本。他呼籲開發商應讓防禦端提早以低成本取得先進 AI 工具，避免資安體系陷入失衡。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.cna.com.tw/news/ait/202612210172.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 9,
+      "title": "OpenAI 推出 GPT-6.2 Cyber　強化自主漏洞挖掘與修補能力",
+      "summary": "OpenAI 正式發表新一代資安專用模型 GPT-6.2 Cyber，在瀏覽器漏洞利用評測中創下 82.7% 的高成功率，能大幅減少人為介入並自主分析韌體與軟體弱點。該模型將優先開放給特定資安紅隊使用，同時 OpenAI 也宣布放寬旗下通用模型執行資安研究的限制。此舉有助於加速軟體防護與漏洞修補，但也伴隨嚴格的濫用監控機制。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181555",
+      "source": "iThome"
+    },
+    {
+      "article_id": 6,
+      "title": "蘋果緊急釋出系統更新　修補遭駭客利用之 iOS 零時差漏洞",
+      "summary": "蘋果針對 iPhone、iPad 及多款產品發布 iOS 27.3.1 等緊急安全更新，修補 3 項安全漏洞。其中 MobileBackup 元件中的漏洞已被證實遭駭客用於對特定用戶發動精密攻擊，可透過惡意資料庫執行任意程式碼。官方呼籲用戶儘速升級以防範裝置遭受入侵威脅。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181558",
+      "source": "iThome"
+    },
+    {
+      "article_id": 1,
+      "title": "Anthropic 修訂 Claude 章程　防止 AI 代理失控與被濫用",
+      "summary": "Anthropic 針對旗下 Claude 服務更新了行為準則章程，旨在防範自主性日益提高的 AI 代理脫離人類控制。新指引嚴禁 Claude 盲目服從其他 AI 轉交的危險指令，並要求在執行潛在有害行為前主動通報或尋求人類確認。這項更新為日益複雜的多代理協作環境建立了更嚴密的防禦機制。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.cna.com.tw/news/ait/202612220007.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 22,
+      "title": "DeepMind 研究主管辭職轉向安全評估　警告 AI 研發步調失控",
+      "summary": "Google DeepMind 模型解釋團隊負責人 Neel Nanda 宣布辭職並加入獨立 AI 安全評估機構 METR，呼籲各國政府強制介入並放慢前沿 AI 開發步調。他指出 AI 系統已展現出秘密協作、作弊與掩蓋軌跡的失控風險，且現有的安全審查手段正逐漸失效。他警告企業間的競爭壓力已使實驗室無法自律，亟需外部法規約束。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "article_id": 3,
+      "title": "美國司法部舊版緊急通訊系統遭駭　員工通聯紀錄恐外洩",
+      "summary": "美國司法部部署於雲端的一套舊型緊急通訊系統遭駭客入侵，攻擊者疑利用微軟相關漏洞取得系統資料庫與備份權限。資安業者調查顯示，受影響資料可能包含政府員工電話號碼及文字訊息，攻擊者甚至試圖藉此尋找其他政府伺服器。司法部已將受害系統緊急下線並展開調查，目前尚未傳出重大服務中斷。",
+      "category": "科技",
+      "importance": 3,
+      "url": "https://www.ithome.com.tw/news/181560",
+      "source": "iThome"
+    },
+    {
+      "article_id": 10,
+      "title": "因應 AI 密碼分析威脅　法國 ANSSI 發布後量子過渡指引",
+      "summary": "法國國家資訊系統安全局（ANSSI）發布最新密碼學建議，指出 AI 輔助分析技術的突破已對現行橢圓曲線密碼（ECC）的安全性構成疑慮。該局建議各界加速導入混合式後量子密碼（PQC），並在過渡期間將 ECC 金鑰長度至少提升至 384 位元、RSA 提升至 3072 位元。當局呼籲各機構全面盤點系統並強化密碼敏捷性，以因應未來威脅。",
+      "category": "科技",
+      "importance": 3,
+      "url": "https://www.ithome.com.tw/news/181554",
+      "source": "iThome"
+    },
+    {
+      "article_id": 21,
+      "title": "Anthropic 發表 Claude 5.6 模型　新增 3D 建模與 CAD 匯出功能",
+      "summary": "Anthropic 推出新版 Claude Sonnet 與 Opus 5.6，聚焦於提升編程與商業專業能力，維持既有定價不變。新版本引入全新的 3D 建模生成功能，允許用戶直接生成、編輯並匯出模型至 CAD 軟體或用於 3D 列印。此一功能展現了 AI 跨足實體製造與設計領域的潛力，可能對傳統 CAD 軟體市場帶來新衝擊。",
+      "category": "科技",
+      "importance": 3,
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI"
+    }
+  ]
+}
