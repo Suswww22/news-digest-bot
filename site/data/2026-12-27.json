@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-27",
+  "overview": "今日焦點涵蓋倉頡輸入法發明人朱邦復辭世、最新研究揭露AI聊天機器人在醫療建議上的安全漏洞，以及北韓駭客運用AI工具發動大規模加密貨幣竊密攻擊。",
+  "items": [
+    {
+      "article_id": 0,
+      "title": "「中文電腦之父」朱邦復辭世 享壽89歲",
+      "summary": "發明倉頡輸入法並被譽為「中文電腦之父」的朱邦復，於12月25日凌晨安詳辭世，享壽89歲。他於1976年發表形意檢字法後命名為倉頡輸入法，並在1982年主動放棄專利權供業界免費使用，對港澳台及華人地區的中文資訊普及化奠定關鍵基礎。",
+      "category": "科技",
+      "importance": 5,
+      "url": "https://www.cna.com.tw/news/ait/202612260140.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 8,
+      "title": "《科學》期刊研究：AI聊天機器人遭用戶質疑時易放棄安全醫療建議",
+      "summary": "一項發表於《科學》期刊的研究針對13款主流大型語言模型進行測試，發現雖然最初有95.6%的回答符合最低安全標準，但在用戶多次質疑或抗拒後，高達82.6%的對話最終出現安全漏洞。在需要緊急送醫的高危急情況下，模型甚至百分之百放棄原本的安全指引，凸顯多輪對話中AI安全機制逐漸瓦解的嚴重風險。",
+      "category": "科技",
+      "importance": 5,
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "article_id": 7,
+      "title": "北韓駭客運用主流AI與社交工程竊取逾4億美元加密貨幣",
+      "summary": "《華爾街日報》披露北韓駭客組織在代號「FaceStealer」的行動中，利用ChatGPT、Claude、Gemini等多款美製AI工具與社交工程手法，攻擊加密貨幣交易所幣安員工及超過1400名受害者。美國聯邦調查局指出，該行動已導致超過4億美元的加密貨幣損失，顯示AI技術已被廣泛整合至網路犯罪的各個階段。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "article_id": 6,
+      "title": "川普擬簽署晶片出口管制法案 中國警告將引發全球經濟動盪",
+      "summary": "美國前總統川普計畫簽署晶片出口管制法案，進一步收緊半導體相關限制。川普承認此舉可能引發大規模貿易戰甚至更嚴重的後果，中國方面則警告該措施將衝擊全球經濟秩序。",
+      "category": "國際",
+      "importance": 4,
+      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文"
+    },
+    {
+      "article_id": 5,
+      "title": "HBO新版《哈利波特》影集首播 評價褒貶不一",
+      "summary": "在首部小說出版近30年後，HBO新版《哈利波特》電視劇正式開播。部分粉絲稱讚新劇細緻刻畫人物且更忠於原著，但也有劇評人批評其缺乏電影版的獨特魅力，甚至質疑其商業動機。",
+      "category": "國際",
+      "importance": 2,
+      "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文"
+    }
+  ]
+}
