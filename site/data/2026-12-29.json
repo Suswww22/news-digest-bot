@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-29",
+  "overview": "今日焦點涵蓋美中地緣政治與科技管制角力、AI模型安全與資安風險升級，以及雲端基礎設施遭受漏洞攻擊等多項重大國際科技動態。",
+  "items": [
+    {
+      "article_id": 0,
+      "title": "防堵AI破解加密機制 Google為Gemini祭出防護措施",
+      "summary": "Google DeepMind宣布為旗下最新Gemini模型導入防護措施，並更新生成式AI使用限制政策，明文禁止利用AI降低廣泛使用的加密軟體安全性。美國國家安全局日前警告未公開的先進AI研究已威脅敏感資訊系統，Google等科技大廠也呼籲各機構應儘快過渡至後量子密碼學。",
+      "category": "科技",
+      "importance": 5,
+      "url": "https://www.cna.com.tw/news/aopl/202612290022.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 7,
+      "title": "涉非法轉移輝達高階AI伺服器 新加坡雲端商遭起訴",
+      "summary": "新加坡警方起訴當地雲端業者Megaspeed，指控其共謀非法轉移576台搭載管制晶片Nvidia H800的伺服器，總值逾1.6億美元。這是涉嫌向中國走私AI晶片的Megaspeed首度面臨刑事罪名，美國商務部亦早已將該公司列入實體清單限制其取得技術。",
+      "category": "科技",
+      "importance": 5,
+      "url": "https://www.ithome.com.tw/news/181755",
+      "source": "iThome"
+    },
+    {
+      "article_id": 6,
+      "title": "美因訴訟瑕疵將長鑫儲存移出軍工名單 聯邦採購禁令仍維持",
+      "summary": "美國國防部因程序違法訴訟判決，宣布將中國記憶體大廠長鑫儲存暫時移出中國軍事企業名單。然而，依據國防授權法針對特定中國晶片商的限制，美國聯邦行政機關採購其產品的禁令仍將按計畫於2027年底正式生效。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181741",
+      "source": "iThome"
+    },
+    {
+      "article_id": 5,
+      "title": "川普政府發布備忘錄 要求聯邦機關依現行法律應對AI風險",
+      "summary": "川普政府成立的「超級智慧工作小組」向聯邦機關首長發布備忘錄，要求全面運用既有民事、刑事及監管權限處理AI引發的風險。白宮強調不應以過度繁複的新法阻礙AI發展，政策重心在於兼顧消費者保護與維持美國產業領導地位。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181759",
+      "source": "iThome"
+    },
+    {
+      "article_id": 2,
+      "title": "AI教父辛頓再發警訊 呼籲各國比照藥品嚴格監管AI",
+      "summary": "諾貝爾物理學獎得主辛頓警告，若人類無法妥善控制超級智慧，AI恐在網路攻擊、生物威脅甚至取代人類主導權方面帶來災難性後果。他主張政府應比照監管藥品的方式，要求科技企業有責任證明其AI產品利大於弊後才准予上市。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.cna.com.tw/news/ait/202612280126.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 9,
+      "title": "VMware重大漏洞公開數日即遭駭客利用 69秒竊取大量管理資料",
+      "summary": "資安公司揭露VMware vCenter重大身分驗證繞過漏洞在修補程式發布僅5天後，便遭駭客利用公開PoC發動攻擊。攻擊者在短短69秒內匯出逾1,500筆單一登入目錄資料與憑證金鑰，美國CISA已將該漏洞列入已知遭利用清單。",
+      "category": "科技",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181750",
+      "source": "iThome"
+    },
+    {
+      "article_id": 3,
+      "title": "OpenSSH 10.7發布：更換預設金鑰並加速導入後量子密碼",
+      "summary": "開源工具OpenSSH釋出10.7版，考量傳統密碼演算法安全性面臨不確定性，將新金鑰預設演算法由Ed25519改為ECDSA P-384，並優先支援混合式後量子簽章。此版本修補了多項安全錯誤，展現團隊因應AI輔助漏洞挖掘趨勢而加快更新步伐的作法。",
+      "category": "科技",
+      "importance": 3,
+      "url": "https://www.ithome.com.tw/news/181758",
+      "source": "iThome"
+    },
+    {
+      "article_id": 4,
+      "title": "OpenAI推Codex Cloud付費功能 支援iPhone免Xcode預覽App",
+      "summary": "OpenAI推出Codex Cloud新功能，讓ChatGPT付費訂閱用戶可直接在iPhone上透過雲端環境下指令開發並預覽iOS App，無需在本機安裝Xcode。此舉強化了行動端程式設計的便利性，使AI輔助軟體開發工具的競爭更加激烈。",
+      "category": "科技",
+      "importance": 3,
+      "url": "https://www.ithome.com.tw/news/181760",
+      "source": "iThome"
+    },
+    {
+      "article_id": 1,
+      "title": "避開陸地瓶頸 科技新創紛紛搶進水上與離岸資料中心",
+      "summary": "面對陸上資料中心面臨的電力與環保抗性，多家美中新創與科技業者正積極投入水下或浮動式海上資料中心研發。業者計畫結合風力、波浪能發電並利用海水自然冷卻，甚至進駐國際水域以降低成本並避開法規限制。",
+      "category": "科技",
+      "importance": 3,
+      "url": "https://www.cna.com.tw/news/ait/202612280170.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 10,
+      "title": "韓國Naver Cloud代管服務遭駭 約200家公部門客戶受波及",
+      "summary": "韓國主要公有雲平臺Naver Cloud的Kubernetes代管服務偵測到未授權存取，造成約200家公部門客戶的部分管理員聯絡資訊外洩。該公司已緊急封鎖外部存取並廢除受影響金鑰，正全面清查入侵途徑與受害範圍。",
+      "category": "科技",
+      "importance": 3,
+      "url": "https://www.ithome.com.tw/news/181747",
+      "source": "iThome"
+    }
+  ]
+}
