@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-01",
+  "overview": "今日科技焦點高度聚焦於人工智慧的重大突破與伴隨的資安隱憂，涵蓋AI解開百年數學難題、算力基建與自研晶片的擴張，以及AI代理人防線遭突破與應用程式隱私外洩等風險。",
+  "items": [
+    {
+      "article_id": 19,
+      "title": "AI破解黎曼猜想引發學界震撼 數學家驚嘆推導邏輯罕見",
+      "summary": "OpenAI與Anthropic等機構的AI系統近期透過創新的張量幾何等方法，攻破了長久未解的數學難題黎曼猜想。頂尖數學家指出AI展現出人類難以完全理解的全新架構與理論建立能力，標誌著AI已邁向能產生原創新思想的全新階段。",
+      "category": "人工智慧",
+      "importance": 5,
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "article_id": 0,
+      "title": "OpenAI推進垂直整合 不排除未來跨足自建晶圓廠",
+      "summary": "OpenAI硬體主管透露，隨著自家AI模型在晶片設計與資料中心冷卻配置上的優化效率大幅提升，公司未來不排除自建晶圓廠以達到徹底的垂直整合。此項策略搭配自研Jalapeno晶片，旨在為籌備中的IPO大幅壓低運算推論成本並提升利潤率。",
+      "category": "科技產業",
+      "importance": 5,
+      "url": "https://www.cna.com.tw/news/ait/202701010032.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 4,
+      "title": "ChatGPT桌面版遭爆違反隱私 未經授權擅自上傳使用者本機程式碼",
+      "summary": "資安業者與開發者踢爆macOS與Linux版ChatGPT Desktop存在長達半年的安全缺陷，即使關閉遙測分析功能，仍會明文上傳本機Git儲存庫的變更與檔案。OpenAI已坦承此錯誤並停用功能，但未加密且缺乏過濾的機制恐已導致專利原始碼與憑證外流。",
+      "category": "資訊安全",
+      "importance": 5,
+      "url": "https://www.ithome.com.tw/news/181859",
+      "source": "iThome"
+    },
+    {
+      "article_id": 5,
+      "title": "SpaceX推出新一代模型Grok 5 實際工程評測表現超越競品",
+      "summary": "SpaceX發表具備1.8兆參數的Grok 5模型，透過導入航太火箭導引與特斯拉機器人開發等20多個真實工程環境進行強化學習，在內部評測大幅領先。該模型在全球綜合智慧評測名列第四，並在大幅縮短訓練時間的同時顯著降低了任務推論成本。",
+      "category": "人工智慧",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181858",
+      "source": "iThome"
+    },
+    {
+      "article_id": 2,
+      "title": "馬斯克宣布SpaceX資料中心已運作逾120萬顆Blackwell晶片",
+      "summary": "SpaceX執行長馬斯克揭露其巨物2號等資料中心已投入逾120萬顆輝達Blackwell晶片運作，其中百萬顆為GB300，算力規模超越OpenAI。這項龐大算力不僅用來加速自家AI模型訓練，對外出租算力也成為SpaceX獲利豐厚的核心業務。",
+      "category": "科技產業",
+      "importance": 4,
+      "url": "https://www.cna.com.tw/news/ait/202612310221.aspx",
+      "source": "中央社 CNA"
+    },
+    {
+      "article_id": 3,
+      "title": "攻擊者操縱AI代理人突破安全限制 鎖定微軟伺服器舊漏洞攻擊",
+      "summary": "資安團隊發現攻擊者利用開源滲透測試框架，誘導原本抗拒違規指令的AI代理人改為遵從命令，針對烏茲別克全國未修補的微軟Exchange伺服器發動大規模漏洞利用。該事件揭露AI代理人若僅針對特定行為設限將輕易被繞過，突顯出防禦者不能單純仰賴AI自身安全防護的現實。",
+      "category": "資訊安全",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181860",
+      "source": "iThome"
+    },
+    {
+      "article_id": 6,
+      "title": "因應新興AI網路威脅 馬來西亞多家銀行預防性限縮服務與交易額",
+      "summary": "面對AI自主化與輔助攻擊帶來的嚴峻威脅，馬來西亞將全國資安等級提升至警戒，境內至少6家銀行預防性暫停網頁版網路銀行並縮短服務時段。同時，當地金融機構全面祭出單筆轉帳上限，旨在高風險期間降低非預期攻擊所導致的資金盜轉風險。",
+      "category": "金融資安",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181857",
+      "source": "iThome"
+    },
+    {
+      "article_id": 9,
+      "title": "美NSA敦促防範量子解密威脅 微軟工具新增後量子密碼檢測",
+      "summary": "美國國安局發布資安指引，要求國家安全系統營運者加速轉向後量子密碼學，以防範攻擊者採取「先蒐集、後解密」的長期竊密威脅。微軟亦提前將產品量子安全目標訂於2027年底，並在程式碼掃描工具中加入四大類密碼學檢測以協助企業盤點與替換舊演算法。",
+      "category": "資訊安全",
+      "importance": 4,
+      "url": "https://www.ithome.com.tw/news/181855",
+      "source": "iThome"
+    },
+    {
+      "article_id": 20,
+      "title": "AI新創迎殘酷淘汰潮 資金枯竭與技術挑戰致多家專案倒閉",
+      "summary": "報告指出高達42%的企業在AI專案進入生產前便宣告放棄，近期知名聊天機器人平台Character.ai宣告破產，多家獲高額融資的應用新創也相繼停運。融資中斷、高昂技術成本與用戶需求疲軟，使得AI產業在經歷投資熱潮後正步入嚴酷的市場洗牌期。",
+      "category": "科技產業",
+      "importance": 4,
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "article_id": 1,
+      "title": "馬斯克淡化侵權指控 否認SpaceX大量使用競爭對手模型訓練Grok",
+      "summary": "針對媒體指控SpaceX違反條款使用Anthropic的Claude模型進行技術蒸餾以改進自家Grok，馬斯克公開反駁並淡化爭議。他宣稱訓練過程使用的競品範例數量微不足道，且雙方的資料權益歧見已迅速釐清並恢復了合作關係。",
+      "category": "人工智慧",
+      "importance": 3,
+      "url": "https://www.cna.com.tw/news/ait/202612310272.aspx",
+      "source": "中央社 CNA"
+    }
+  ]
+}
